@@ -4,7 +4,7 @@ from flask_cors import CORS
 app = Flask(__name__)
 CORS(app)  # allow React/GitHub Pages to call this
 
-# 👇 this makes the Heroku "Open app" button show something nice
+
 @app.route("/", methods=["GET"])
 def home():
     return "✅ Flask HW5 backend is running on Heroku."
