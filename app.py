@@ -4,6 +4,11 @@ from flask_cors import CORS
 app = Flask(__name__)
 CORS(app)
 
+@app.route("/")
+def home():
+    return "✅ Flask HW5 backend is running successfully!"
+
+
 @app.route("/checkin", methods=["GET"])
 def check_in():
     project_id = request.args.get("projectId")
